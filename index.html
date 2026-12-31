@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nkuaj Keeb – Khách hàng nói gì về shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#16203a;--mute:#5d6882;--line:#dde2ec;--brand:#1f3a8a;--tag:#d6334a;--zalo:#0068ff;--bubble:#e7efff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1524;--card:#18203a;--ink:#eef1f8;--mute:#9aa6c4;--line:#2a3558;--brand:#8fb0ff;--bubble:#22305a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1524;--card:#18203a;--ink:#eef1f8;--mute:#9aa6c4;--line:#2a3558;--brand:#8fb0ff;--bubble:#22305a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;padding-bottom:96px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+header.hero{background:var(--brand);color:#fff;padding:36px 0 44px;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
+:root[data-theme="dark"] header.hero,:root:not([data-theme="light"]) header.hero{--h:1}
+@media (prefers-color-scheme:dark){header.hero{background-color:#1a2a5e;color:#fff}}
+.hero h1{font-size:28px;line-height:1.2;font-weight:800;margin:0 0 10px}
+.hero{text-align:center}.hero p{margin:0 0 20px;opacity:.9;font-size:15px}
+.avatar{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;border:3px solid #fff;background:var(--tag);color:#fff;display:grid;place-items:center;font-size:28px;font-weight:800;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.shopname{font-size:15px;font-weight:700;margin:0 0 14px;opacity:.95}
+.tagline{display:inline-block;background:var(--tag);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:4px 14px 4px 14px;margin-bottom:14px}
+.stats{display:flex;gap:10px}
+.stat{flex:1;background:rgba(255,255,255,.12);border-radius:10px;padding:10px 8px;text-align:center}
+.stat b{display:block;font-size:20px;font-weight:800}
+.stat span{font-size:12px;opacity:.85}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0 10px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid var(--line)}
+.tab{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab:focus-visible,.fab:focus-visible,.item:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.item{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;border:0;padding:0;cursor:pointer;color:#fff;font:inherit;text-align:left;background:var(--c1)}
+.item img,.item video{width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;background:linear-gradient(160deg,var(--c1),var(--c2))}
+.ph small{opacity:.85;font-size:12px}
+.badge{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
+.play{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.play::after{content:"";border-left:12px solid #16203a;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.chats{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.chat .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.av{width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+.chat .who b{font-size:14px}
+.chat .who small{display:block;color:var(--mute);font-size:12px}
+.bubble{background:var(--bubble);border-radius:4px 14px 14px 14px;padding:10px 14px;font-size:15px}
+.stars{color:#f2a900;letter-spacing:2px;font-size:14px;margin-top:8px}
+h2{font-size:18px;margin:26px 0 0}
+.note{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px;color:var(--mute);font-size:14px;margin:20px 0}
+.fab{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:528px;margin:0 auto;background:var(--zalo);color:#fff;text-decoration:none;font-weight:700;font-size:16px;text-align:center;padding:15px;border-radius:14px;box-shadow:0 6px 20px rgba(0,104,255,.4);z-index:10}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:20;display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img,.lb video{max-width:100%;max-height:80vh;border-radius:8px}
+.lb .box{width:100%;max-width:520px;color:#fff;text-align:center}
+.lb button{margin-top:14px;background:#fff;color:#16203a;border:0;font:inherit;font-weight:700;padding:10px 28px;border-radius:999px;cursor:pointer}
+.addbar{display:none;margin:16px 0 0;padding:14px;border:2px dashed var(--brand);border-radius:12px;text-align:center}
+.addbar button{background:var(--brand);color:#fff;border:0;font:inherit;font-weight:700;padding:12px 22px;border-radius:999px;cursor:pointer}
+:root[data-theme="dark"] .addbar button{color:#0f1524}
+.addbar p{margin:8px 0 0;font-size:13px;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:10px 0 20px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="avatar" id="avatar">NK</div>
+  <div class="shopname">Nkuaj Keeb</div>
+  <span class="tagline">Bán thật – Giao thật</span>
+  <h1>Khách hàng đã nhận hàng và nói gì về shop?</h1>
+  <p>Giao hàng toàn quốc. Đây là hình, video thật và lời nhắn của khách đã mua.</p>
+  <div class="stats">
+    <div class="stat"><b>500+</b><span>khách đã mua</span></div>
+    <div class="stat"><b>10 năm</b><span>làm nghề may</span></div>
+    <div class="stat"><b>4.9/5</b><span>khách hài lòng</span></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <div class="tabs" role="group" aria-label="Lọc nội dung">
+    <button class="tab" data-f="all" aria-pressed="true">Tất cả</button>
+    <button class="tab" data-f="video" aria-pressed="false">Video khách</button>
+    <button class="tab" data-f="photo" aria-pressed="false">Hình khách</button>
+    <button class="tab" data-f="chat" aria-pressed="false">Lời cảm ơn</button>
+  </div>
+
+  <div class="addbar" id="addbar"><button id="addbtn">+ Thêm ảnh / video từ thư viện</button><input type="file" id="pick" accept="image/*,video/*" multiple hidden><p id="addmsg">Chỉ chủ shop thấy nút này</p></div>
+  <section id="media"><div class="grid" id="grid"></div></section>
+  <section id="chatsec"><h2>Lời nhắn từ khách hàng</h2><div class="chats" id="chats"></div></section>
+
+  <div class="note">Có thắc mắc về mẫu, size hay giá? Nhắn Zalo cho shop, shop trả lời trực tiếp.</div>
+  <footer>Nkuaj Keeb</footer>
+</main>
+
+<a class="fab" id="zalo" href="https://zalo.me/0378257342" target="_blank" rel="noopener">Nhắn Zalo cho shop</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><div class="box"><div id="lbm"></div><p id="lbt"></p><button id="lbx">Đóng</button></div></div>
+
+<script>
+// ====== CHỈNH Ở ĐÂY ======
+var ZALO = "0378257342"; // số Zalo của shop
+var AVATAR = ""; // ảnh chủ shop (tên file ảnh), để trống thì hiện chữ NK
+if(AVATAR){document.getElementById('avatar').innerHTML='<img src="'+AVATAR+'" alt="Chủ shop">';}
+// type: video | photo ; src: để trống thì hiện ô mẫu; thay bằng ảnh/video thật của khách
+var MEDIA = [
+ {type:"video",title:"Chị Lan – Hà Nội nhận áo dài",src:"",c1:"#1f3a8a",c2:"#4f6fd8"},
+ {type:"photo",title:"Anh Hùng – Đà Nẵng nhận quần tây",src:"",c1:"#7a1f3d",c2:"#d6334a"},
+ {type:"photo",title:"Chị Thu – TP.HCM nhận đầm",src:"",c1:"#0f5a4a",c2:"#2fa58a"},
+ {type:"video",title:"Cô Hạnh – Cần Thơ mở hàng",src:"",c1:"#4a2b83",c2:"#8a63d2"},
+ {type:"photo",title:"Chị Mai – Huế nhận set đồ",src:"",c1:"#7a4a10",c2:"#d89a3a"},
+ {type:"photo",title:"Bạn Vy – Hải Phòng nhận áo khoác",src:"",c1:"#244a6b",c2:"#5aa0cf"}
+];
+var CHATS = [
+ {name:"Chị Lan",place:"Hà Nội",text:"Áo nhận được đẹp hơn trong hình, đường may chắc chắn. Cảm ơn shop nhiều nha!"},
+ {name:"Anh Hùng",place:"Đà Nẵng",text:"Giao nhanh, đúng size, vải mặc mát. Lần sau anh đặt thêm."},
+ {name:"Cô Hạnh",place:"Cần Thơ",text:"Lúc đầu cô cũng lo mua mạng, nhận hàng xong yên tâm rồi. Shop nhiệt tình lắm."}
+];
+// ==========================
+var z=document.getElementById('zalo');z.href="https://zalo.me/"+ZALO;
+var grid=document.getElementById('grid'),chats=document.getElementById('chats');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function addItem(m){
+ var b=document.createElement('button');b.className='item';b.dataset.t=m.type;b.style.setProperty('--c1',m.c1);b.style.setProperty('--c2',m.c2);
+ b.setAttribute('aria-label','Xem '+m.title);
+ var inner=m.src?(m.type==='video'?'<video src="'+m.src+'" muted playsinline preload="metadata"></video>':'<img src="'+m.src+'" alt="'+esc(m.title)+'">'):'<div class="ph"><small>Ảnh/video khách sẽ ở đây</small></div>';
+ b.innerHTML=inner+'<span class="badge">'+(m.type==='video'?'Video':'Hình')+'</span>'+(m.type==='video'?'<span class="play"></span>':'')+'<div class="ph" style="background:linear-gradient(transparent 55%,rgba(0,0,0,.7));justify-content:flex-end"><b style="font-size:13px;line-height:1.3">'+esc(m.title)+'</b></div>';
+ b.onclick=function(){openLb(m)};grid.appendChild(b);
+}
+MEDIA.forEach(addItem);
+CHATS.forEach(function(c){
+ var d=document.createElement('div');d.className='chat';
+ d.innerHTML='<div class="who"><div class="av">'+esc(c.name.split(' ').pop()[0])+'</div><div><b>'+esc(c.name)+'</b><small>'+esc(c.place)+' – khách đã mua</small></div></div><div class="bubble">'+esc(c.text)+'</div><div class="stars" aria-label="5 sao">★★★★★</div>';
+ chats.appendChild(d);
+});
+var tabs=document.querySelectorAll('.tab');
+tabs.forEach(function(t){t.onclick=function(){
+ tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t)});
+ var f=t.dataset.f;
+ document.querySelectorAll('.item').forEach(function(it){it.style.display=(f==='all'||f===it.dataset.t)?'':'none'});
+ document.getElementById('media').style.display=(f==='chat')?'none':'';
+ document.getElementById('chatsec').style.display=(f==='video'||f==='photo')?'none':'';
+}});
+var lb=document.getElementById('lb'),lbm=document.getElementById('lbm'),lbt=document.getElementById('lbt');
+function openLb(m){
+ lbm.innerHTML=m.src?(m.type==='video'?'<video src="'+m.src+'" controls autoplay playsinline></video>':'<img src="'+m.src+'" alt="">'):'<div style="aspect-ratio:3/4;border-radius:12px;background:linear-gradient(160deg,'+m.c1+','+m.c2+');display:grid;place-items:center;padding:20px">Chưa có ảnh/video</div>';
+ lbt.textContent=m.title;lb.classList.add('on');
+}
+function closeLb(){lb.classList.remove('on');lbm.innerHTML=''}
+document.getElementById('lbx').onclick=closeLb;
+lb.onclick=function(e){if(e.target===lb)closeLb()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
+(async function(){
+ try{
+  if(!window.claude)return;
+  var db=await claude.use('db'),assets=await claude.use('assets');
+  if(!db)return;
+  var col=db.collection('media'),msg=document.getElementById('addmsg');
+  col.orderBy('t','desc').onSnapshot(function(s){
+   var real=s.docs.map(function(d){var x=d.data();x.c1='#1f3a8a';x.c2='#4f6fd8';return x});
+   if(!real.length)return;
+   grid.innerHTML='';real.forEach(addItem);
+   var on=document.querySelector('.tab[aria-pressed="true"]');if(on)on.click();
+  },function(){});
+  if(!assets)return;
+  document.getElementById('addbar').style.display='block';
+  var pick=document.getElementById('pick');
+  document.getElementById('addbtn').onclick=function(){pick.click()};
+  pick.onchange=async function(){
+   var files=Array.from(pick.files);
+   for(var i=0;i<files.length;i++){
+    var f=files[i];msg.textContent='Đang tải '+(i+1)+'/'+files.length+'...';
+    try{
+     var r=await assets.upload(f);
+     await col.add({type:f.type.indexOf('video')===0?'video':'photo',title:'Khách hàng '+new Date().toLocaleDateString('vi-VN'),src:r.url,t:Date.now()});
+    }catch(e){msg.textContent='Không tải được: '+f.name+' (tối đa 20MB)';return}
+   }
+   msg.textContent='Đã thêm xong!';pick.value='';
+  };
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
